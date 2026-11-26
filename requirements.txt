@@ -1,0 +1,16 @@
+# Core analysis
+numpy>=1.26
+pandas>=2.2
+scipy>=1.11
+scikit-learn>=1.4
+networkx>=3.2
+matplotlib>=3.8
+adjustText>=1.0
+
+# Optional: structured output for the exploratory local-LLM section (cell "13-6f")
+pydantic>=2.5
+ollama>=0.3
+
+# Running the notebook
+jupyterlab>=4.0
+ipykernel>=6.29

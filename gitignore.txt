@@ -1,0 +1,5 @@
+posts.csv
+coordination_output/
+*PRIVATE*.csv
+ollama_fast_checkpoint.csv
+.ipynb_checkpoints/
